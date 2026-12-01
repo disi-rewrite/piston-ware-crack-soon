@@ -1,1 +1,2 @@
 loadstring(game:HttpGet("https://raw.githubusercontent.com/themagicpiston/pistonware/refs/heads/main/loader.lua", true))()
+print("the time of key will be an random time but the key is infinite dont worry after it"" expires if u reload the script i will be back")
